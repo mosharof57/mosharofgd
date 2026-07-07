@@ -1,0 +1,136 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Sora:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Poppins", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Sora", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-brand-blue: #2563EB;
+  --color-brand-cyan: #06B6D4;
+  --color-brand-purple: #8B5CF6;
+  --color-brand-rose: #EC4899;
+  --color-slate-950: #0F172A;
+  --color-gray-950: #111827;
+}
+
+/* Custom Scrollbar for Light Theme */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F1F5F9;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 9999px;
+  border: 2px solid #F1F5F9;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94A3B8;
+}
+
+/* Custom Selection */
+::selection {
+  background: rgba(37, 99, 235, 0.15);
+  color: #1E3A8A;
+}
+
+/* Premium Light-Mode Glassmorphism Card Effects */
+.glass-panel {
+  background: rgba(255, 255, 255, 0.55);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  box-shadow: 0 4px 30px rgba(15, 23, 42, 0.03);
+}
+
+.glass-panel-hover {
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.glass-panel-hover:hover {
+  background: rgba(255, 255, 255, 0.85);
+  border-color: rgba(37, 99, 235, 0.15);
+  box-shadow: 0 20px 40px -15px rgba(37, 99, 235, 0.1);
+  transform: translateY(-4px);
+}
+
+/* Accent Glow and Typographic Shadows */
+.glow-text-cyan {
+  text-shadow: 0 0 20px rgba(6, 182, 212, 0.15);
+}
+
+.glow-text-blue {
+  text-shadow: 0 0 20px rgba(37, 99, 235, 0.15);
+}
+
+/* Infinite abstract floating background animations */
+@keyframes float-slow {
+  0%, 100% {
+    transform: translateY(0px) scale(1) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-20px) scale(1.05) rotate(180deg);
+  }
+}
+
+@keyframes float-reverse {
+  0%, 100% {
+    transform: translateY(0px) scale(1.05) rotate(180deg);
+  }
+  50% {
+    transform: translateY(20px) scale(1) rotate(0deg);
+  }
+}
+
+.animate-float-1 {
+  animation: float-slow 25s infinite ease-in-out;
+}
+
+.animate-float-2 {
+  animation: float-reverse 30s infinite ease-in-out;
+}
+
+.animate-float-3 {
+  animation: float-slow 20s infinite ease-in-out;
+}
+
+/* Typing Caret Animation */
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+.typing-caret::after {
+  content: '|';
+  margin-left: 2px;
+  color: #2563EB;
+  animation: blink 1s infinite;
+}
+
+/* Masonry Grid Adjustments */
+.masonry-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 24px;
+}
+
+/* Custom card shadow styling */
+.glow-card {
+  box-shadow: 0 10px 40px rgba(37, 99, 235, 0.04);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #FAFBFD;
+  color: #1E293B;
+  overflow-x: hidden;
+}
