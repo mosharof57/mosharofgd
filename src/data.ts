@@ -132,7 +132,7 @@ export const TIMELINE: TimelineItem[] = [
     id: "t1",
     period: "2024 – Present",
     title: "Freelance Graphic Designer",
-    organization: "Rivers Creative Studio",
+    organization: "Hossain Creative Studio",
     description: "Crafting modern branding systems, packaging blueprints, and social visual suites for 30+ international clients. Led the rebranding of three tech startups and delivered custom visual kits with a 100% satisfaction rating.",
     type: "experience"
   },
@@ -301,7 +301,7 @@ export const TESTIMONIALS: Testimonial[] = [
     name: "Eleanor Vance",
     role: "CEO, Aurora Tech Labs",
     avatarUrl: "https://picsum.photos/seed/eleanor/100/100",
-    quote: "Alex is an absolute visionary. He completely overhauled our brand identity, translating our complex tech stack into a clean, geometric visual universe. The response from investors and customers has been outstanding!",
+    quote: "Mosharof is an absolute visionary. He completely overhauled our brand identity, translating our complex tech stack into a clean, geometric visual universe. The response from investors and customers has been outstanding!",
     rating: 5
   },
   {
@@ -309,7 +309,7 @@ export const TESTIMONIALS: Testimonial[] = [
     name: "Marcus Thorne",
     role: "Marketing Director, Thera Botanicals",
     avatarUrl: "https://picsum.photos/seed/marcus/100/100",
-    quote: "Working with Alex was seamless. His sustainable skincare packaging designs look extremely luxurious and premium on retail shelves. His attention to detail on the print die-lines saved us tons of production time.",
+    quote: "Working with Mosharof was seamless. His sustainable skincare packaging designs look extremely luxurious and premium on retail shelves. His attention to detail on the print die-lines saved us tons of production time.",
     rating: 5
   },
   {
@@ -317,7 +317,7 @@ export const TESTIMONIALS: Testimonial[] = [
     name: "Sienna Miller",
     role: "Creative Director, Altus Fashion",
     avatarUrl: "https://picsum.photos/seed/sienna/100/100",
-    quote: "Alex has a stellar command of Swiss grids and typography contrast. He crafted digital carousels and print flyers that elevated our campaign aesthetics. Fast communication, professional deliveries, and impeccable craft.",
+    quote: "Mosharof has a stellar command of Swiss grids and typography contrast. He crafted digital carousels and print flyers that elevated our campaign aesthetics. Fast communication, professional deliveries, and impeccable craft.",
     rating: 5
   }
 ];
