@@ -30,7 +30,7 @@ export const PERSONAL_INFO = {
     facebook: "https://www.facebook.com/mister.mosharof.hossain",
     instagram: "https://www.instagram.com/mr.mosharof.hossain",
     x: "https://x.com/me.mosharof.hossain",
-    whatsapp: "https://wa.me/8801925076358",
+    whatsapp: "https://wa.me/8801729532657",
     email: "mailto:mosharofhossain121523@gmail.com"
   },
   stats: [
@@ -40,7 +40,7 @@ export const PERSONAL_INFO = {
     { value: "100%", label: "Client Satisfaction" }
   ],
   contact: {
-    phone: "(+880) 1925076358",
+    phone: "(+880) 1729532657",
     email: "mosharofhossain121523@gmail.com",
     location: "Uttara, Sector #10, Dhaka-1230, Bangladesh",
     mapQuery: "Uttara, Sector #10, Dhaka-1230, Bangladesh"
